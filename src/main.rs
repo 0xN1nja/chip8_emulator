@@ -58,14 +58,14 @@ fn draw_screen(emu: &Emu, canvas: &mut Canvas<Window>) {
 fn main() {
     let args: Vec<_> = env::args().collect();
     if args.len() != 2 {
-        println!("Usage: cargo run path/to/game");
+        println!("Usage: cargo run path/to/rom");
         return;
     }
 
     let sdl_context = sdl2::init().unwrap();
     let video_subsystem = sdl_context.video().unwrap();
     let window = video_subsystem
-        .window("Chip-8 Emulator", WINDOW_WIDTH, WINDOW_HEIGHT)
+        .window("CHIP-8 Emulator", WINDOW_WIDTH, WINDOW_HEIGHT)
         .position_centered()
         .opengl()
         .build()

@@ -9,7 +9,7 @@ This emulator implements the standard CHIP-8 instruction set as documented in [C
 ```bash
 git clone https://github.com/0xN1nja/chip8_emulator.git
 cd chip8_emulator
-cargo run --release <path-to-rom-file>
+cargo run <path-to-rom-file>
 ```
 
 You can find a collection of CHIP-8 ROMs at [kripod/chip8-roms](https://github.com/kripod/chip8-roms).
